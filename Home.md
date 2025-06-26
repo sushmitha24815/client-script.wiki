@@ -2,7 +2,7 @@ Client Scripts
 
 Introduction 
 
-Client Scripts in ServiceNow are JavaScript snippets that run in the browser to control and enhance user interaction with forms and list views. They execute in real time as users interact with the platform, enabling dynamic UI changes, validations, and user feedback mechanisms without server calls.
+Client Scripts in ServiceNow are the browser to control and enhance user interaction with forms and list views. They execute in real time as users interact with the platform, enabling dynamic UI changes, validations, and user feedback mechanisms without server calls.
 
 Use Client Scripts
 Client Scripts are used to:
